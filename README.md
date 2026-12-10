@@ -4,11 +4,12 @@
 
 I work where **economics, finance and software** meet: I build full-stack products, data tools and AI-assisted applications that solve real problems, from stock analysis to accounting software.
 
-- 📈 Interested in **finance, data analysis and fintech**
+- 📈 Interested in **risk management, treasury, strategy and data science**
+- 📊 Preparing for the **FRM (Financial Risk Manager) Part I** exam
 - 🧑‍🏫 Teaching assistant for **CS121** at Bilkent
 - 🎓 McKinsey Forward Program · Coursera: *Introduction to Data Analysis Using Python*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Necati%20Mehmet%20Yerdelen-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/necati-mehmet-yerdelen-235327204/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Necati%20Mehmet%20Yerdelen-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/necatiyerdelen/)
 
 ## 🚀 Featured Projects
 
