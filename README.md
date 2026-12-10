@@ -8,6 +8,8 @@ I work where **economics, finance and software** meet: I build full-stack produc
 - 🧑‍🏫 Teaching assistant for **CS121** at Bilkent
 - 🎓 McKinsey Forward Program · Coursera: *Introduction to Data Analysis Using Python*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Necati%20Mehmet%20Yerdelen-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/necati-mehmet-yerdelen-235327204/)
+
 ## 🚀 Featured Projects
 
 | Project | What it is | Stack |
