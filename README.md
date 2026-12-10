@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Necati 👋
 
-<!--
-**DarthCoder007/DarthCoder007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Economics student at Bilkent University** (Ankara, Türkiye · Class of 2028) and **founder of SHEVODESIGN LTD**, a UK-based e-commerce company selling on Amazon UK & DE.
 
-Here are some ideas to get you started:
+I work where **economics, finance and software** meet: I build full-stack products, data tools and AI-assisted applications that solve real problems, from stock analysis to accounting software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📈 Interested in **finance, data analysis and fintech**
+- 🧑‍🏫 Teaching assistant for **CS121** at Bilkent
+- 🎓 McKinsey Forward Program · Coursera: *Introduction to Data Analysis Using Python*
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Esvex – Financial Analysis**](https://github.com/DarthCoder007/Financial-Analysis) | AI-assisted stock (BIST, US) and fund (TEFAS) analysis with indicators, news sentiment and scenario reports | Python · FastAPI · React Native |
+| [**YERNEX**](https://github.com/DarthCoder007/yernex-muhasebe) | Pre-accounting & business management platform for startups and SMEs, with an AI assistant and desktop app | Next.js · TypeScript · Prisma · PostgreSQL · Electron |
+| [**Language Coach**](https://github.com/DarthCoder007/langexam-ai-coach) | AI exam-prep app for IELTS, TOEFL, TestDaF and Goethe, with offline mode | React Native · Expo · Node.js |
+| [**Travel Friend**](https://github.com/DarthCoder007/travel-friend) | Flight & stay search, airline campaign radar, price alerts and trip budgeting | Next.js · TypeScript · Tailwind |
+| [**Stock Predictor**](https://github.com/DarthCoder007/stock-predictor) | ML model estimating short-term stock return probabilities | Python · scikit-learn |
+
+## 🛠 Tools & Technologies
+
+**Languages:** Python · TypeScript · SQL  
+**Web & Mobile:** Next.js · React · React Native (Expo) · Node.js · FastAPI · Tailwind CSS  
+**Data & AI:** pandas · numpy · scikit-learn · LLM APIs · Stata · Excel  
+**Databases & Tools:** PostgreSQL · Prisma · SQLite · Git · Electron
+
+---
+
+<sub>All code in my repositories is © Necati Mehmet Yerdelen, all rights reserved, and is shared for portfolio purposes only.</sub>
