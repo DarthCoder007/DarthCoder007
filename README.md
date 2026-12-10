@@ -1,4 +1,4 @@
-# Hi, I'm Necati 👋
+# Hi, I'm Necati Mehmet 👋
 
 **Economics student at Bilkent University** (Ankara, Türkiye · Class of 2028) and **founder of SHEVODESIGN LTD**, a UK-based e-commerce company selling on Amazon UK & DE.
 
